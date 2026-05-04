@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="cream_background">#FDFBF7</color> <!-- Cream yang lembut -->
+    <color name="navy_button">#1A365D</color>     <!-- Navy gelap yang elegan -->
+    <color name="navy_button_text">#FFFFFF</color> <!-- Putih untuk teks tombol -->
+    <color name="text_primary">#2D3748</color>
+</resources>
